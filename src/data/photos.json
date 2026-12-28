@@ -1,0 +1,187 @@
+{
+  "arches": {
+    "widths": [
+      480,
+      960,
+      1920
+    ],
+    "width": 1920,
+    "height": 1280
+  },
+  "coast-house": {
+    "widths": [
+      480,
+      960,
+      1920
+    ],
+    "width": 1920,
+    "height": 1275
+  },
+  "coast-pool": {
+    "widths": [
+      480,
+      960,
+      1920
+    ],
+    "width": 1920,
+    "height": 1267
+  },
+  "dining": {
+    "widths": [
+      480,
+      960,
+      1024
+    ],
+    "width": 1024,
+    "height": 682
+  },
+  "double-height": {
+    "widths": [
+      480,
+      727
+    ],
+    "width": 727,
+    "height": 1024
+  },
+  "hero": {
+    "widths": [
+      480,
+      960,
+      1920
+    ],
+    "width": 1920,
+    "height": 942
+  },
+  "living-warm": {
+    "widths": [
+      480,
+      960,
+      1024
+    ],
+    "width": 1024,
+    "height": 683
+  },
+  "living-window": {
+    "widths": [
+      480,
+      960,
+      1024
+    ],
+    "width": 1024,
+    "height": 685
+  },
+  "medina-door": {
+    "widths": [
+      480,
+      960,
+      1920
+    ],
+    "width": 1920,
+    "height": 2791
+  },
+  "office-desk": {
+    "widths": [
+      480,
+      960
+    ],
+    "width": 960,
+    "height": 640
+  },
+  "office-meeting": {
+    "widths": [
+      480,
+      960,
+      1024
+    ],
+    "width": 1024,
+    "height": 683
+  },
+  "oudayas": {
+    "widths": [
+      480,
+      960,
+      1920
+    ],
+    "width": 1920,
+    "height": 1440
+  },
+  "render": {
+    "widths": [
+      480,
+      960,
+      1920
+    ],
+    "width": 1920,
+    "height": 1280
+  },
+  "riad-court": {
+    "widths": [
+      480,
+      960,
+      1920
+    ],
+    "width": 1920,
+    "height": 2463
+  },
+  "riad-door": {
+    "widths": [
+      480,
+      960,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "riad-fountain": {
+    "widths": [
+      480,
+      960,
+      1920
+    ],
+    "width": 1920,
+    "height": 1424
+  },
+  "salon": {
+    "widths": [
+      480,
+      727
+    ],
+    "width": 727,
+    "height": 1024
+  },
+  "site": {
+    "widths": [
+      480,
+      960,
+      1024
+    ],
+    "width": 1024,
+    "height": 683
+  },
+  "table": {
+    "widths": [
+      480,
+      960,
+      1024
+    ],
+    "width": 1024,
+    "height": 727
+  },
+  "villa-terrace": {
+    "widths": [
+      480,
+      960
+    ],
+    "width": 960,
+    "height": 720
+  },
+  "zellige": {
+    "widths": [
+      480,
+      960,
+      1920
+    ],
+    "width": 1920,
+    "height": 1440
+  }
+}
